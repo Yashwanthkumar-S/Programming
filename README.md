@@ -5,8 +5,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/Yashwanthkumar-S/Programming/tree/master/0724-find-pivot-index) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/Yashwanthkumar-S/Programming/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/Yashwanthkumar-S/Programming/tree/master/0724-find-pivot-index) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/Yashwanthkumar-S/Programming/tree/master/0974-subarray-sums-divisible-by-k) |
+## Hash Table
+|  |
+| ------- |
+| [0974-subarray-sums-divisible-by-k](https://github.com/Yashwanthkumar-S/Programming/tree/master/0974-subarray-sums-divisible-by-k) |
 <!---LeetCode Topics End-->
