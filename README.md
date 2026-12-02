@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Yashwanthkumar-S/Programming/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Yashwanthkumar-S/Programming/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0283-move-zeroes](https://github.com/Yashwanthkumar-S/Programming/tree/master/0283-move-zeroes) |
 | [0724-find-pivot-index](https://github.com/Yashwanthkumar-S/Programming/tree/master/0724-find-pivot-index) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Yashwanthkumar-S/Programming/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Prefix Sum
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Yashwanthkumar-S/Programming/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Yashwanthkumar-S/Programming/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0283-move-zeroes](https://github.com/Yashwanthkumar-S/Programming/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Yashwanthkumar-S/Programming/tree/master/0344-reverse-string) |
 ## Binary Search
 |  |
