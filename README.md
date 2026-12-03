@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Yashwanthkumar-S/Programming/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0242-valid-anagram](https://github.com/Yashwanthkumar-S/Programming/tree/master/0242-valid-anagram) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Yashwanthkumar-S/Programming/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Two Pointers
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Yashwanthkumar-S/Programming/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0242-valid-anagram](https://github.com/Yashwanthkumar-S/Programming/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Yashwanthkumar-S/Programming/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Yashwanthkumar-S/Programming/tree/master/0345-reverse-vowels-of-a-string) |
@@ -41,4 +43,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Yashwanthkumar-S/Programming/tree/master/0242-valid-anagram) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Yashwanthkumar-S/Programming/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
