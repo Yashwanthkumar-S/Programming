@@ -57,4 +57,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0876-middle-of-the-linked-list](https://github.com/Yashwanthkumar-S/Programming/tree/master/0876-middle-of-the-linked-list) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/Yashwanthkumar-S/Programming/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
