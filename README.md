@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Yashwanthkumar-S/Programming/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Yashwanthkumar-S/Programming/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Yashwanthkumar-S/Programming/tree/master/0345-reverse-vowels-of-a-string) |
+| [0412-fizz-buzz](https://github.com/Yashwanthkumar-S/Programming/tree/master/0412-fizz-buzz) |
 ## Sorting
 |  |
 | ------- |
@@ -61,4 +62,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Yashwanthkumar-S/Programming/tree/master/0009-palindrome-number) |
+| [0412-fizz-buzz](https://github.com/Yashwanthkumar-S/Programming/tree/master/0412-fizz-buzz) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/Yashwanthkumar-S/Programming/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
