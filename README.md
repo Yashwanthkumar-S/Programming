@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Yashwanthkumar-S/Programming/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0035-search-insert-position](https://github.com/Yashwanthkumar-S/Programming/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Yashwanthkumar-S/Programming/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0219-contains-duplicate-ii](https://github.com/Yashwanthkumar-S/Programming/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/Yashwanthkumar-S/Programming/tree/master/0283-move-zeroes) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Yashwanthkumar-S/Programming/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Yashwanthkumar-S/Programming/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## String
 |  |
