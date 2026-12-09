@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Yashwanthkumar-S/Programming/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Yashwanthkumar-S/Programming/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/Yashwanthkumar-S/Programming/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Yashwanthkumar-S/Programming/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Yashwanthkumar-S/Programming/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0014-longest-common-prefix](https://github.com/Yashwanthkumar-S/Programming/tree/master/0014-longest-common-prefix) |
 | [0242-valid-anagram](https://github.com/Yashwanthkumar-S/Programming/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Yashwanthkumar-S/Programming/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Yashwanthkumar-S/Programming/tree/master/0345-reverse-vowels-of-a-string) |
@@ -70,4 +72,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/Yashwanthkumar-S/Programming/tree/master/0412-fizz-buzz) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Yashwanthkumar-S/Programming/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
