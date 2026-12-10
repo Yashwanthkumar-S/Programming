@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Yashwanthkumar-S/Programming/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0202-happy-number](https://github.com/Yashwanthkumar-S/Programming/tree/master/0202-happy-number) |
 | [0219-contains-duplicate-ii](https://github.com/Yashwanthkumar-S/Programming/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Yashwanthkumar-S/Programming/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Yashwanthkumar-S/Programming/tree/master/0268-missing-number) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Yashwanthkumar-S/Programming/tree/master/0005-longest-palindromic-substring) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Yashwanthkumar-S/Programming/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Yashwanthkumar-S/Programming/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/Yashwanthkumar-S/Programming/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Yashwanthkumar-S/Programming/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Yashwanthkumar-S/Programming/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Yashwanthkumar-S/Programming/tree/master/0345-reverse-vowels-of-a-string) |
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Yashwanthkumar-S/Programming/tree/master/0009-palindrome-number) |
+| [0202-happy-number](https://github.com/Yashwanthkumar-S/Programming/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Yashwanthkumar-S/Programming/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/Yashwanthkumar-S/Programming/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Yashwanthkumar-S/Programming/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -104,4 +107,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/Yashwanthkumar-S/Programming/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/Yashwanthkumar-S/Programming/tree/master/0389-find-the-difference) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Yashwanthkumar-S/Programming/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
