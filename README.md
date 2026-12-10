@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Yashwanthkumar-S/Programming/tree/master/0009-palindrome-number) |
+| [0070-climbing-stairs](https://github.com/Yashwanthkumar-S/Programming/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/Yashwanthkumar-S/Programming/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Yashwanthkumar-S/Programming/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/Yashwanthkumar-S/Programming/tree/master/0412-fizz-buzz) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Yashwanthkumar-S/Programming/tree/master/0005-longest-palindromic-substring) |
+| [0070-climbing-stairs](https://github.com/Yashwanthkumar-S/Programming/tree/master/0070-climbing-stairs) |
 ## Manacher
 |  |
 | ------- |
@@ -112,4 +114,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Yashwanthkumar-S/Programming/tree/master/0202-happy-number) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Yashwanthkumar-S/Programming/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
